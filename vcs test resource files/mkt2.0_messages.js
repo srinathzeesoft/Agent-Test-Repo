@@ -2,6 +2,7 @@ Mkt3L10n.AccountAnalyzerChart = {
   Trend: "Trend now now now now now now now now now now now now now now now now now now now fsafasfasf",
   Trend1: "Trend testing now now now now now now now now now now now now now now now",
   Trend2: "Trend check now now now now now now now one",
+  Trend2: "Trend check now now now now now now now one",
   Opportunity: "Opportunity",
   Opportunity: "Opportunity4",
   Opportunity: "Opportunity",
