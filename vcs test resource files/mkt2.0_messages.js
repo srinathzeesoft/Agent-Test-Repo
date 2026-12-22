@@ -7,6 +7,7 @@ Mkt3L10n.AccountAnalyzerChart = {
   Opportunity: "Opportunity1",
   Opportunity: "Opportunity2",
   Opportunity: "Opportunity4",
+  Opportunity: "Opportunity5",
   Opportunity: "Opportunity",
   Interactions: "Interactions",
   Week_Of_Date_Interaction: "<b>Week of {0} - ({1} interaction{2})</b> ",
